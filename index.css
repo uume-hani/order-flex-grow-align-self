@@ -1,0 +1,61 @@
+.main{
+display: flex;
+height: 500px;
+justify-content: center;
+align-items: center;
+font-size: 50px;
+gap: 50px;
+background-color: aquamarine;
+}
+.item{
+    background-color: burlywood;
+font-weight: bold;
+text-align: center;
+width: 200px;
+height: 170px;
+font-family: Arial, Helvetica, sans-serif;
+border-radius: 50%;
+text-align: center;
+
+}
+ .one{
+order: 1;
+background-color: blueviolet;
+
+
+}
+
+.two{
+order: 4;
+background-color: paleturquoise;
+}
+.three{
+order: 4;
+background-color: powderblue;
+}
+.four{
+    order: 5;
+    background-color: palevioletred;
+}
+.five{
+order: 5;
+background-color: plum;
+}
+.six{
+order: 6;
+background-color: palegoldenrod;
+}
+.seven{
+    order: 7;
+    background-color:peru ;
+} 
+/* .one{
+flex-grow: 1;
+
+}
+.two{
+    flex-grow: 1;
+}
+.three{
+    flex-grow: 2;
+} */
